@@ -1,0 +1,33 @@
+# Getting Started with Android Studio
+
+We'll be showing you how to setup Android Studio, however, feel free to use whatever IDE you like. Eclipse offers Android Development support via plugins as well. 
+
+1. Firstly, you need to fork the project to your GitHub repo. It's easy... See [forking a repo](https://help.github.com/articles/fork-a-repo/) for more details.
+
+2. Download and install Android Studio from the [downloads](https://developer.android.com/studio/) page. Leave all the defaults selected when installing.
+
+3. Upon first launch, the IDE will present a project setup dialog. Choose "Check out Project from Version Control".
+
+![Android Studio Project Setup](https://i2.wp.com/www.ioiobot.com/wp-content/uploads/2015/04/6-Andriod-Studio-Start-Up-Screen.jpg?fit=624%2C386)
+
+4. Choose to clone a GitHub repository.
+
+5. Since this is the first time you're connecting Android Studio to GitHub, you'll prompted to enter your API token. You can either hit the 'Create API Token', or go to your GitHub settings page, generate a new token, and paste it into the token field. If you generate a token from within IDE, you'll be prompted for your account credentials. If you don't have a GitHub account, you'll need to create one. There's a 'Sign Up' link at the bottom of the dialog as well.
+
+![Android Studio API Token](https://i.imgur.com/znjX7eh.jpg)
+
+6. Once the IDE has connected successfully to your account, a dialog will appear to choose the repo to clone. Your repos will appear in dropdown menu. Select **your** TreeTracker fork (where the repo URL contains '../<your-username>/treetracker-android').
+
+7. Android Studio will take a few minutes to clone the repo and attempt to build from Gradle. The build will generate an exception due to the missing Cloud Storage keys file. Create a file named 'treetracker.keys.properties' in the root directory. Get the keys from someone in the Slack chat and paste them in the file.
+
+![TreeTracker Keys Exception](https://i.imgur.com/NsUvnKN.png)
+
+8. If you have the SDK installed, the following may not apply. Attempt to re-build the project again (if it didn't happen automatically). This time the following error will appear. Click the "Install missing platforms(s) and sync project" link. When the installation is done, the project will re-build automatically.
+
+![Missing platform error](https://i.imgur.com/PZvc066.jpg)
+
+9. If you have the build tools installed, the following may not apply. This time the following error will appear. Click the "Install Build Tools... " link.
+
+![Build Tools](https://i.imgur.com/gyw034i.jpg)
+
+Lastly, to maintain the coding style standards, go to File->Settings->Editor->Code Style->Java. Under the "Tabs and Indents" tab, ensure "Use tab character" is unselected.
