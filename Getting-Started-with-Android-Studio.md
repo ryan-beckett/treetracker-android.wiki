@@ -16,7 +16,7 @@ We'll be showing you how to setup Android Studio, however, feel free to use what
 
 ![Android Studio API Token](https://i.imgur.com/znjX7eh.jpg)
 
-6. Once the IDE has connected successfully to your account, a dialog will appear to choose the repo to clone. Your repositories will appear in the drop-down menu. Select **your** TreeTracker fork (where the repo URL contains '../<your-username>/treetracker-android').
+6. Once the IDE has connected successfully to your account, a dialog will appear to choose the repo to clone. Your repositories will appear in the drop-down menu. Select **your** TreeTracker fork (where the repo URL contains '../'your-username'/treetracker-android').
 
 7. Android Studio will take a few minutes to clone the repo and attempt to build from Gradle. The build will generate an exception due to the missing Cloud Storage keys file. Create a file named 'treetracker.keys.properties' in the root directory. Get the keys from someone in the Slack chat and paste them in the file.
 
