@@ -54,7 +54,9 @@ We'll be showing you how to setup Android Studio, however, feel free to use what
 
 1. **Note that** for the first launch, an error dialog may appear stating "Emulator: emulator: ERROR: Missing initial data partition file:". This is a known bug. After the first launch, it shouldn't appear again.
 
-2. If the emulator keeps crashing (and you have limited RAM), it helps to use [use HDD as RAM](https://stackoverflow.com/questions/47739661/android-studio-emulator-and-process-finished-with-exit-code-0). In fact, even if the emulator isn't crashing, this tactic may speed up the emulation.
+2. If the emulator keeps crashing you can try to always start the emulator via a cold boot. This setting is in the device settings in the AVD manager. This requires that you don't select 'Save snapshot... to boot faster' option when presented.
+
+3. If the emulator **still** keeps crashing (and you have limited RAM), it helps to use [use HDD as RAM](https://stackoverflow.com/questions/47739661/android-studio-emulator-and-process-finished-with-exit-code-0). In fact, even if the emulator isn't crashing, this tactic may speed up the emulation.
 
 # Making a contribution
 
